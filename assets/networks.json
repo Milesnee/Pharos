@@ -1,0 +1,20 @@
+{
+  "atlantic-testnet": {
+    "name": "Pharos Atlantic Testnet",
+    "rpcUrl": "https://atlantic.dplabs-internal.com",
+    "chainId": 688689,
+    "explorerUrl": "https://atlantic.pharosscan.xyz",
+    "explorerApiUrl": "https://api.socialscan.io/pharos-atlantic-testnet/v1/explorer/command_api/contract",
+    "nativeToken": "PHRS",
+    "blockTime": "~2s"
+  },
+  "pacific-mainnet": {
+    "name": "Pharos Pacific Mainnet",
+    "rpcUrl": "https://pacific.dplabs-internal.com",
+    "chainId": 688690,
+    "explorerUrl": "https://pacific.pharosscan.xyz",
+    "explorerApiUrl": "https://api.socialscan.io/pharos-pacific-mainnet/v1/explorer/command_api/contract",
+    "nativeToken": "PHRS",
+    "blockTime": "~2s"
+  }
+}
